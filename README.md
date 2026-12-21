@@ -1,30 +1,49 @@
-# 东方苍神缘起 V · 简体中文试玩补丁 r1775
+# 东方苍神缘起 V Ver.1_0_0_win · 简体中文试玩补丁 r1778
 
-剧情、任务、装备、技能和怪物图鉴都可以用中文试玩了。任务说明里写清了谁能参战、可以穿什么装备，战斗菜单里也补上了「状态」的中文字图。
+**[下载中文补丁 ZIP](https://github.com/TianGetsuKin/touhou-souzin-v-zh/releases/download/r1778/SouzinV_zh_Build11017032_r1778.zip)**　[Steam Windows 版](https://store.steampowered.com/app/2101110/) · Ver.1_0_0_win · Build 11017032 · 汉化 r1778
 
-请下载下表里的 ZIP。适用 Steam Windows 版，安装前请在游戏的「属性 → 更新」里核对 Build ID。
+**请用日文版。每次启动都要在标题画面重新选择中文。**
 
-| 游戏 | Steam Build | 中文补丁 |
-| --- | --- | --- |
-| [东方苍神缘起 V](https://store.steampowered.com/app/2101110/) | 11017032 | [下载 ZIP](https://github.com/TianGetsuKin/touhou-souzin-v-zh/releases/download/r1775/SouzinV_zh_Build11017032_r1775.zip) |
+剧情、任务、装备、技能和怪物图鉴已译。r1778 修复了部分分辨率下选中中文却无法切换的问题。
 
-### 怎么安装
+## 怎么安装
 
-1. 先退出游戏。右键 Steam 库里的游戏，选「管理 → 浏览本地文件」。
-2. 解压下载的 ZIP。按里面的「先读我.txt」备份将被覆盖的文件，备份放在游戏文件夹外。
-3. 将「覆盖到游戏目录」**里面的内容**复制到游戏根目录，合并文件夹并覆盖同名文件。
-4. 每次启动后先进入标题画面的设置，找到「日本語」，用左右键选「中文」并确认。等切换完成再开始游戏或读档。
+请下载上面的 ZIP，跳过 Source code。备份请放在游戏目录外。装过 r1775 的玩家请先还原旧补丁。
 
-### 试玩前请看
+1. 退出游戏，备份存档。在 Steam 库右键游戏，点「属性 → 更新」核对 Build ID。
+2. 选「管理 → 浏览本地文件」，打开能看到 `SouzinV.exe` 的目录。备份 `SouzinV.exe`。
+3. 解压 ZIP，将「覆盖到游戏目录」**里面的内容**复制到这里，合并文件夹并替换同名文件。
+4. 在标题画面选「オプション」。用 W、S 找到「日本語」，按 A 或 D 选「中文」，按 X 确认。等菜单变成中文，按 Z 返回。
 
-会替换 SouzinV.exe 并新增 TouhouVW.dll 和 TouhouVW 文件夹，不能混用《幻想魔录 W》的文件。请先备份存档，试用时另存一格。部分图片和特殊场景可能仍有日文。欢迎反馈多行任务说明、战斗指令和手柄界面的显示问题。
+## 常见问题
 
-这是玩家制作的免费补丁，翻译和校对有 AI 参与。已核对归档内容并在隔离副本里试过安装和还原。本次没有在 Windows 或 Steam Deck 上实机通关，长句换行、菜单显示和实际触发还需要大家帮忙看看。
+**选了中文为什么没变？**  
+先确认安装的是《苍神缘起 V》补丁。等语言栏显示「中文」后按 X，再按 Z 退出设置。直接按 Z 会取消选择。
 
-遇到错译、卡关或显示不全，欢迎[在这里反馈](https://github.com/TianGetsuKin/touhou-souzin-v-zh/issues)。带上游戏名、版本和出问题的画面，能更快找到原句。
+**能接着玩旧存档吗？**  
+本次成功读入了旧档。先备份，再另存到空栏位。
 
-### 想换回原版
+**装过旧补丁，或游戏更新了怎么办？**  
+游戏版本没变，先还原旧补丁再装。游戏已更新，请移走补丁新增文件，用 Steam 验证游戏文件完整性。Build 不同请等适配，别把旧备份盖回去。
 
-退出游戏，按「先读我.txt」移除本次新增的文件，放回备份。若游戏已经更新，清理新增文件后用 Steam 验证完整性，保留新版文件。升级补丁前也请先还原。
+**怎么还原？**  
+退出游戏。放回备份的 `SouzinV.exe`，移走补丁新增的 `TouhouVW.dll` 和 `TouhouVW` 文件夹。
 
-[文件校验值](https://github.com/TianGetsuKin/touhou-souzin-v-zh/releases/download/r1775/SHA256SUMS.txt)
+**有错译或文字显示不全？**  
+欢迎[在这里反馈](https://github.com/TianGetsuKin/touhou-souzin-v-zh/issues)。请附上游戏版本、出问题的地点或菜单，最好带一张截图。
+
+## 实测和已知问题
+
+- 在 960×540 下切换中文，读取已有存档并进入地图。
+
+少量技能、场地标记和界面图片仍有日文。
+
+2026 年 12 月 21 日在 Windows 上完成以上抽测。尚未通关，也未测试 Steam Deck。
+
+### 相关官方公告
+
+[Touhou SouzinengiV(en) 1_0_2 Patch](https://store.steampowered.com/news/app/2101110/view/5306971121508756264)（2023-04-17）
+
+这里采用日文标题画面的版本号。官方公告中的 1_0_2 对应英文版。
+
+免费同人汉化，翻译与校对有 AI 参与。字体许可随包附上。　[文件校验值](https://github.com/TianGetsuKin/touhou-souzin-v-zh/releases/download/r1778/SHA256SUMS.txt)
