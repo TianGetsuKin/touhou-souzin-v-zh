@@ -1,6 +1,6 @@
-# 东方苍神缘起 V Ver.1_0_0_win · 简体中文试玩补丁 r1780
+# 东方苍神缘起 V Ver.1_0_0_win · 简体中文试玩补丁 r1781
 
-**[下载中文补丁 ZIP](https://github.com/TianGetsuKin/touhou-souzin-v-zh/releases/download/r1780/SouzinV_zh_Build11017032_r1780.zip)**　Steam Windows 日文版 · Ver.1_0_0_win · Build 11017032
+**[下载中文补丁 ZIP](https://github.com/TianGetsuKin/touhou-souzin-v-zh/releases/download/r1781/SouzinV_zh_Build11017032_r1781.zip)**　Steam Windows 日文版 · Ver.1_0_0_win · Build 11017032
 
 ## 安装
 
@@ -19,16 +19,22 @@
 **怎么还原？**  
 放回备份的 SouzinV.exe，移走补丁新增的 TouhouVW.dll 和 TouhouVW 文件夹。要保留语言设置，请先备份 preferences 文件夹。
 
-## 本版内容
+## 本次更新
 
-剧情、任务、装备、技能和怪物图鉴已译。修复重启后语言变回日文的问题。
+按原作符卡核对招式名，统一了「绯红之击」等译名。修正道具效果和阵形说明，区分状态诱发和抵抗。
 
-已在 960×540 下检查读档和语言菜单，新版两次启动均沿用中文。少量技能、场地标记和图片保留日文。
+## 汉化范围
+
+含剧情、任务、装备、技能和怪物图鉴译文。重启后保留语言选择。
+
+少量技能、场地标记和图片保留日文。
+
+本版已在独立副本验证安装和还原，尚未进游戏试玩。上版在 Windows 抽查了读档、语言菜单和重启后的语言设置。
 
 版本号见日文标题画面，下方公告中的 1_0_2 对应英文版。
 
-[反馈问题](https://github.com/TianGetsuKin/touhou-souzin-v-zh/issues)　请附游戏版本、出问题的场景和截图。
+[反馈问题](https://github.com/TianGetsuKin/touhou-souzin-v-zh/issues)　请附游戏版本、所在场景和截图。
 
-免费汉化，翻译与校对有 AI 参与。仅抽测 Windows 版，未通关。
+免费汉化，翻译与校对有 AI 参与。
 
-[Touhou SouzinengiV(en) 1_0_2 Patch · 2023-04-17](https://store.steampowered.com/news/app/2101110/view/5306971121508756264) · [校验值](https://github.com/TianGetsuKin/touhou-souzin-v-zh/releases/download/r1780/SHA256SUMS.txt)
+[Touhou SouzinengiV(en) 1_0_2 Patch · 2023-04-17](https://store.steampowered.com/news/app/2101110/view/5306971121508756264) · [校验值](https://github.com/TianGetsuKin/touhou-souzin-v-zh/releases/download/r1781/SHA256SUMS.txt)
