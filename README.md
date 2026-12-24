@@ -6,6 +6,21 @@
 
 修复了选好中文后，重启游戏又变回日文的问题。
 
+## 日文攻略
+
+**[《东方苍神缘起 V》攻略 Wiki](https://w.atwiki.jp/touhou_souzinv/)** · [常见问题](https://w.atwiki.jp/touhou_souzinv/pages/13.html) · [V 版改动](https://w.atwiki.jp/touhou_souzinv/pages/14.html)
+
+汉化以日文版为底本，方便对照日文 Wiki 查找地名、技能和装备。查攻略时，游戏里的「魔法之森」对应 Wiki 的[「魔法の森」](https://w.atwiki.jp/touhou_souzinv/pages/19.html)。
+
+## 汉化效果
+
+<p align="center">
+  <a href="screenshots/title.jpg"><img src="screenshots/title.jpg" width="380" alt="《东方苍神缘起 V》中文标题菜单"></a>
+  <a href="screenshots/opening.jpg"><img src="screenshots/opening.jpg" width="380" alt="博丽神社前，魔理沙和灵梦的开场对白"></a>
+</p>
+
+标题菜单摄于 r1784，开场对白取自早期实测，台词与本版一致。点击图片可查看原图。
+
 ## 安装与升级
 
 首次安装请使用对应版本的 Steam 日文原版。已安装本项目 r1780、r1781 或 r1783 的玩家可直接覆盖升级。
