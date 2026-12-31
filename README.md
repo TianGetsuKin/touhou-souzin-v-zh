@@ -50,3 +50,5 @@
 免费汉化，翻译与校对有 AI 参与。
 
 [校验值](https://github.com/TianGetsuKin/touhou-souzin-v-zh/releases/download/r1784/SHA256SUMS.txt) · [英文版 1_0_2 更新公告](https://store.steampowered.com/news/app/2101110/view/5306971121508756264)（本补丁适用于日文版）
+
+[参与校对 · 汉化译稿与译表构建方法](maintenance/README.md)
